@@ -1,0 +1,22 @@
+{
+  "name": "multi-protocol-liquidation",
+  "version": "1.0.0",
+  "description": "Multi-Protocol Flash Loan Liquidation Engine for Radiant, Moonwell, Aave and Compound",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile"
+  },
+  "keywords": ["liquidation", "mev", "aave", "radiant", "moonwell", "compound"],
+  "author": "algoteknik (Bugraky123)",
+  "license": "MIT",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "dotenv": "^18.0.7"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "hardhat": "^2.29.1"
+  }
+}
